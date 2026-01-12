@@ -1,0 +1,528 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: system-ui;
+    font-weight: 500;
+  text-transform: capitalize;
+  
+  
+}
+
+ :root {
+  --primary-color: rgb(240, 159, 59);
+
+}
+
+
+.space_mag{
+    margin: 20px 150px;
+}
+
+
+body{
+
+ background-image:linear-gradient(50deg,#F5F5F5 ,#F5F5F5);}
+/* start the haeding for the web*/
+header{
+    display: flex;
+    justify-content: space-between;
+    /* background-color: aqua; */
+    align-items: center;
+    border-bottom:  1px solid var(--primary-color);
+    padding: 20px 0;
+    margin: 0 150px;
+}
+header i{
+    margin-right: 10px;
+    color:  rgb(252, 161, 50);
+}
+header h2{
+  font-size: 24px;
+  font-weight: 500;
+  text-transform: capitalize;
+  
+}
+main h2 span,
+ header h2 span{
+    color: rgb(216, 128, 19);
+ }
+header nav{
+
+}
+header nav ul {
+ list-style: none;
+ display: flex;
+}
+header nav ul li{
+ margin: 0 30px;
+}
+ header nav ul li a{
+ text-decoration: none;
+ font-size: 16px;
+ color: rgba(0, 0, 0, 0.793);
+ padding: 10px 0;
+
+ 
+ }
+ header nav ul li a:hover{
+    color: rgb(216, 128, 19);
+    border-bottom: 1px solid rgb(216, 128, 19);
+ }
+ 
+  header button{
+    border: none;
+    font-size: 16px;
+    background-color: var(--primary-color);
+    outline: none;
+      padding: 10px 20px;
+    border-radius: 10px;
+    transition: 1s;
+    color: white;
+ }
+ 
+
+ header button:hover{
+    background-color: rgb(216, 128, 19);
+    color: beige;
+ }
+ /*finsth the header*/
+ .frist{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1%;
+    border-radius: 20px;
+ }
+ .frist .who{
+    margin-top: 45px;
+    width: fit-content;
+    padding: 10px 15px;
+    border-radius: 15px ;
+    background-color: rgba(250, 202, 125, 0.332);
+    color:  rgb(240, 159, 59);
+ }
+ .frist h1{
+    margin-top: 1%;
+    font-weight:700;
+    font-size: 50px;
+ }
+ .frist h1 span{
+    color:  rgb(240, 159, 59);
+    font-weight: 700;
+ }
+ .frist p{
+    width: 50%;
+    margin-top: 1%;
+ }
+ .frist .button{
+    margin-top: 2%;
+ }
+ 
+ .frist .button button{
+    padding:10px 15px;
+    border: 1px solid rgb(121, 120, 120);
+    background-color:transparent ;
+    border-radius: 10px;
+    margin-left: 10px;
+    transition: 1s;
+
+ }
+ .frist .button button:hover{
+    background-color:rgb(240, 159, 59) ;
+    color: aliceblue;
+    border: 1px solid transparent;
+ 
+ }
+ .frist .button #team{
+    padding:10px 15px;
+    border: none;
+    background-color:rgb(240, 159, 59) ;
+    color: aliceblue;
+    border-radius: 10px;
+ }
+ /* finish the frist*/
+ .compeltion{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 5%;
+ }
+ 
+ .compeltion .number h2{
+    font-size: 36px;
+    color: rgb(240, 159, 59) ;
+      text-align: center;
+
+ }
+ .compeltion .number p{
+      text-align: center;
+      color: rgb(130, 130, 130);
+ }
+/*finssh compeltion*/
+.pillars{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    margin-top: 5%;
+    padding: 25px;
+    border-radius: 20px;
+}
+.pillars h2{
+ margin-top: 4%;
+ font-size: 28px;
+text-align: center;
+color: rgb(232, 170, 64);
+}
+
+.pillars p{
+ margin-top:1%;
+ text-align: center;
+}
+.pillars div{
+    margin-top: 2%;
+}
+.pillars .core{
+    width:100% ;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 4%;
+    
+}
+.pillars .core .box{
+    width: 32%;
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    filter: drop-shadow(2px 4px 2px rgb(150, 146, 146));
+    
+}
+.pillars .core .box i{
+    color: rgb(240, 159, 59) ;
+    background-color: rgb(244, 245, 175);
+    width: 50px;
+    padding: 15px;
+
+
+}
+.pillars .core .box h3{
+    margin-top:6%;
+}
+.pillars .core .box p{
+    color: rgb(94, 94, 93);
+    margin-top:6%;
+    text-align: justify;
+    font-size: 14px;
+}
+/*finsih the pillars */
+.member{
+    width: 100%;
+    padding: 20px;
+    margin-top:4%
+} 
+.member h2{
+ font-size: 32px;
+}
+.member h2 i{
+    margin-right: 14px;
+    color:rgb(240, 159, 59);
+
+}
+.member p{
+ margin-top: 5px;
+}
+.member .pepole{
+ width: 100%;
+ display: flex;
+ justify-content:space-between;
+
+ margin-top: 4%;
+}
+.member .pepole .box{
+    background-color: #ffffff;
+    width: 24%;
+    border-radius: 20px;
+    transition: 1s;
+    filter: drop-shadow(2px 2px 4px rgb(197, 193, 193));
+
+}
+.member .pepole .box:hover{
+    transform: translateY(-10%);
+}
+
+.member .pepole .box div{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.member .pepole .box div img{
+
+    margin-top: 6%;
+    width: 50%;
+    border-radius: 50%
+
+}
+.member .pepole .box h3{
+    text-align: center;
+    margin-top: 4%;
+}
+.member .pepole .box p{
+    text-align: center;
+    color:rgb(240, 159, 59);
+
+}
+.member .pepole .box i {
+    text-align:center;
+    font-size: 20px;
+    margin-top: 8%;
+    margin-left:45%;
+    color: rgb(168, 170, 171);
+}
+.member .pepole .box i:hover{
+  color:rgb(240, 159, 59);
+  transform: scale(1.2);
+
+}
+
+.member .pepole .box div{
+    margin-top: 10%;
+}
+/*finisth the member*/
+.impact{
+    width: 80%;
+    margin: 10% auto;
+    background-color:rgb(253, 252, 250) ;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 10px;
+    filter: drop-shadow(2px 2px 4px rgb(197, 193, 193));
+
+}
+.impact .img,
+.impact .contain{
+    width: 48%;
+    
+}
+.impact .contain{
+    padding: 20px;
+}
+.impact .contain h3{
+    margin-top: 5%;
+    font-size: 30px;
+}
+.impact .contain p{
+    margin-top: 5%;
+}
+.impact .contain button{
+    margin-top: 5%;
+    padding: 10px 20px;
+    background-color: rgb(240, 159, 59);
+    border: none;
+    outline: none;
+    color: aliceblue;
+    border-radius: 10px;
+}
+.impact .img {
+    background-image: url("../image/about.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 250px;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+
+}
+
+
+
+
+ /* start footer*/
+footer{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(50deg,rgb(49, 49, 49),rgb(134, 127, 127));
+    justify-content: space-between;
+    padding: 40px 20px;
+    margin-top: 5%;
+    width: 100%;
+
+    flex-direction: column;
+    gap: 50px;
+}
+.foot{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+
+}
+.dived,
+.pow,
+.icons,
+.artical{
+color: var(--primary-color);
+}
+.icons li{
+    color: var(--primary-color);
+}
+ .foot h3{
+    color: aliceblue;
+ }
+h3 i,
+.foot h3 span{
+    color: var(--primary-color);
+}
+
+.least p{
+  color: aliceblue;
+}
+ul{
+    list-style: circle;
+}
+
+
+
+
+@media (max-width:1200px)
+{
+
+    header{
+        margin: 0 50px;
+    }
+    .space_mag{
+        margin:20px 50px;
+    }
+    
+    .impact{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 90%;
+    }
+    .impact .img{
+        width: 100%;
+        border-top-left-radius:10px ;
+     border-top-right-radius:10px ;
+     border-bottom-left-radius: 0px;
+
+
+    }
+    .impact .contain{
+        text-align: center;
+        width: 100%;
+    }
+
+}
+@media(max-width:950px)
+{   
+
+    .member .pepole{
+        flex-wrap: wrap;
+        gap: 40px ;
+    }
+     .member .pepole .box{
+        width: 45%;
+     }
+     .pillars .core{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+        justify-content: unset;
+        align-items: center;
+     }
+     .pillars .core .box{
+        width: 80%;
+
+    }
+
+     .compeltion .number h2{
+           font-size: 22px;
+     }
+
+
+          .compeltion .number p{
+              font-size: 12px;
+          }
+
+
+     .frist h1,
+     .frist span{
+        font-size: 30px;
+     }
+      .frist p{
+        font-size: 14px;
+        text-align: center;
+        width: 100%;
+      }
+    .space_mag{
+        margin: 20px 25px;
+    }
+    header{
+        margin: 0 20px;
+    }
+
+    header nav ul li{
+        margin:  0 10px;
+    }
+    header h2{
+        font-size: 20px;
+    }
+    header button{
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    header nav ul li a{
+        font-size: 14px;
+    }
+
+
+}
+@media(max-width:750px)
+{
+
+    .member h2{
+        font-size: 24px;
+    }
+    .artical,
+    .pow,
+    .dived,
+    .icons{
+        display: none;
+    }
+}
+
+@media(max-width:550px)
+{
+
+
+
+       .member .pepole{
+        flex-wrap: nowrap;
+        gap: 20px ;
+        flex-direction:  column;
+        justify-content: center;
+        align-items: center;
+    }
+     .member .pepole .box{
+        width: 80%;
+     }
+    
+    .space_mag{
+        margin:  20px 5px;
+    }
+    header nav ul li a{
+        display: none;
+  
+}
+}

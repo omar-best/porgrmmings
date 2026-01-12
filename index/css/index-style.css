@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: system-ui;
+    font-weight: 500;
+  text-transform: capitalize;
+  color: aliceblue;
+  
+}
+ 
+
+:root {
+  --primary-color: rgb(240, 159, 59);
+
+}
+
+body{
+   backdrop-filter: blur(5px);
+   background-image: url("../image/img-1.webp");
+   background-position:center ;
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-attachment: fixed;
+}
+ .over{
+       margin: 0 150px;
+ }
+/* start the haeding for the web*/
+header{
+    display: flex;
+    justify-content: space-between;
+    /* background-color: aqua; */
+    align-items: center;
+    border-bottom: 1px solid var(--primary-color);
+    padding: 20px 0;
+}
+
+header h2 i{
+color: var(--primary-color);
+}
+header h2{
+  font-size: 24px;
+  font-weight: 500;
+  text-transform: capitalize;
+  
+}
+main span,
+ header h2 span{
+    color: rgb(216, 128, 19);
+ }
+header nav{
+
+}
+header nav ul {
+ list-style: none;
+ display: flex;
+}
+header nav ul li{
+ margin: 0 30px;
+}
+ header nav ul li a{
+ text-decoration: none;
+ font-size: 16px;
+ color: rgba(254, 251, 251, 0.909);
+ padding: 10px 0;
+
+ 
+ }
+ header nav ul li a:hover{
+    color: rgb(216, 128, 19);
+    border-bottom: 1px solid rgb(216, 128, 19);
+ }
+
+
+ header button{
+    border: none;
+    font-size: 16px;
+    background-color: var(--primary-color);
+    outline: none;
+      padding: 10px 20px;
+    border-radius: 10px;
+    transition: 1s;
+ }
+ main .git,
+ main button
+ {
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: transparent;
+    border: 1px solid rgb(139, 136, 132);
+    font-size: 16px;
+    transition:  1s;
+ }
+ main button:hover,
+ header button:hover{
+    background-color: rgb(216, 128, 19);
+    color: beige;
+ }
+
+ .contain{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    height: 90vh;
+    
+    
+ }
+ .contain main{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+ }
+ 
+ main h1{
+   
+    font-size: 45px;
+ }
+ main i{
+    color: rgb(211, 119, 28);
+    font-size: 24px;
+ }
+ main p{
+    margin-top: 30px;
+    font-size: 18px;
+ }
+ main button{
+    padding: 10px 20px;
+    margin-top: 30px;
+ }
+main .git{
+      background-color: rgb(216, 128, 19);
+    color: beige;
+}
+ main .button{
+   display: flex;
+   gap: 5px;
+ }
+
+ @media (max-width:1250px)
+ {
+   main p,
+   main h1{
+      text-align: center;
+   }
+header nav ul li{
+    margin: 0 10px;
+ }
+ .over{
+   margin:0 20px;
+ }
+
+ 
+}
+
+@media(max-width:800px){
+   header nav ul li a{
+    display:none ;
+   }
+   main h1{
+      font-size: 36px;
+   }
+   main p{
+      font-size: 14px;
+   }
+   main button,
+   main .git{
+      padding: 10px 10px;
+      font-size: 14px;
+   }
+   header button{
+      padding: 5px 20px;
+   }
+
+}
+
+@media(max-width:400px)
+{
+     main h1{
+      font-size: 30px;
+   }
+   main p{
+      font-size: 14px;
+   }
+}

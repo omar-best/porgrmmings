@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/list-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    
+ 
+ 
+  
+    </head>
+<body>
+    
+    <header>
+        <h2><span>l</span>earn <span>f</span>ast</h2>
+       <nav>
+            <ul>
+                <li><a href="../../index/html/index.html">home</a></li>
+                <li><a href="../../service/html/service.html">service</a></li>
+                <li><a href="../../about/html/about.html">about</a></li>
+                <li><a href="../../list/html/list.html">list</a></li>
+                <li><a href="../../concat/html/conact.html">conact</a></li>
+            </ul>
+        </nav>
+        <a href="../../login/html/login.html"><button type="button">login</button>
+</a>
+    </header>
+    <div class="space_mag">
+    <main>
+        <!--strart the porgrammge-->
+  <div class="porgram">
+	
+	
+	
+           
+        
+        </div>
+        <!--finish the .porgrame-->
+        <!--start the boxes-->
+        <!--start the desgine box-->
+        <h2> <i class="fas fa-code"></i> popular porgramming language desgine</h2>
+        <div class="desgine">
+            <div class="boxes">
+                <section class="box">
+                    <img src="../image/vue.png" alt="vue">
+                    <p> A progressive JavaScript framework for building user interfaces.
+                    </p>
+                </section>
+                <section class="box">
+                    <img src="../image/html.png" alt="html">
+                    <p> A basic language for interactive web development
+                    </p>
+                </section>
+                <section class="box">
+                    <img src="../image/javescript.png" alt="javescript">
+                    <p> A basic language for interactive web development
+                    </p>
+                </section>
+                <section class="box">
+                    <img src="../image/css.png" alt="css">
+                    <p> A style sheet language used for presentation and design.
+                    </p>
+                </section>
+                <section class="box">
+                    <img src="../image/react.png" alt="react">
+                    <p> A JavaScript library for building user interfaces
+                    </p>
+                </section>
+            </div>
+            <button type="button">git start</button>
+        </div>
+        <!--finish  the desgine box-->
+        <!--start the porgram box-->
+        <h2> <i class="fas fa-code"></i> popular porgramming language porgramming</h2>
+        <div class="porgraming">
+            <div class="boxes">
+                <section class="box">
+                    <img src="../image/javescript.png" alt="javescript">
+                    <p> A progressive JavaScript framework for building user interfaces.
+                    </p>
+                </section>
+                <section class="box">
+                    <img src="../image/jave.png" alt="jave">
+                    <p> ava is a high-level, object-oriented programming language that is platform-independent
+                    </p>
+                </section>
+                <section class="box">
+                    <img src="../image/go.png" alt="go">
+                    <p> Go is a programming language developed by Google, known for its simplicity and speed.
+                    </p>
+                </section>
+                <section class="box">
+                    <img src="../image/dart (1).png" alt="dart">
+                    <p> Dart is a programming language developed by Google, primarily used for building mobile
+                    </p>
+                </section>
+                <section class="box">
+                    <img src="../image/pyhone.png" alt="pyhone">
+                    <p>Python is a high-level, easy-to-learn programming language that support.
+                    </p>
+                </section>
+            </div>
+            <div class="boxes">
+                <section class="box">
+                    <img src="../image/php.png" alt="php">
+                    <p>PHP is a widely-used open-source server-side scripting language
+                    </p>
+                </section>
+                <section class="box">
+                    <img src="../image/sql.png" alt="SQL">
+                    <p> SQL is a language used to manage and query relational databases.
+                    </p>
+                </section>
+                <section class="box">
+                    <img src="../image/kotline.png" alt="koyline">
+                    <p> Kotlin is a modern programming language developed by JetBrains. It is fully
+                    </p>
+                </section>
+                <section class="box">
+                    <img src="../image/c++ (1).png" alt="c++">
+                    <p>++ is an older but powerful programming language that supports
+                    </p>
+                </section>
+                <section class="box">
+                    <img src="../image/cshrap.png" alt="c sharp">
+                    <p> C# is a programming language developed by Microsoft.
+                    </p>
+                </section>
+            </div>
+            <button type="button">git start</button>
+        </div>
+        <h2><i class="fas fa-chalkboard-user"></i> best learing channels for coding</h2>
+        <div class="channels">
+            <section class="name_channels">
+                <img src="../image/list1 (2).png" alt="">
+                <div class="defintion">
+                    <h3>learn code</h3>
+                    <p>this the channel best in web desgine and help you become developer in website it's free</p>
+                    <button>follow</button>
+                </div>
+            </section>
+            <section class="name_channels">
+                <img src="../image/list1 (3).png" alt="">
+                <div class="defintion">
+                    <h3>Traversy Media</h3>
+                    <p>Brad Traversy covers a wide range of web development topics. His tutorials are great for
+                        beginners .</p>
+                    <button>follow</button>
+                </div>
+            </section>
+            <section class="name_channels">
+                <img src="../image/list1 (2).png" alt="">
+                <div class="defintion">
+                    <h3>alzero web</h3>
+                    <p>the best channels in arbic is eplaine all languge you spent good time when you learn</p>
+                    <button>follow</button>
+                </div>
+            </section>
+            <section class="name_channels">
+                <img src="../image/list1 (3).png" alt="">
+                <div class="defintion">
+                    <h3>The Net Ninja</h3>
+                    <p>This channel provides clear and concise tutorials on various programming languages and frameworks
+                        like JavaScript, Python, React.</p>
+                    <button>follow</button>
+                </div>
+            </section>
+            <section class="name_channels">
+                <img src="../image/list1 (2).png" alt="">
+                <div class="defintion">
+                    <h3>freeCodeCamp</h3>
+                    <p>A fantastic channel that offers free, in-depth courses on programming.</p>
+                    <button>follow</button>
+                </div>
+            </section>
+            <section class="name_channels">
+                <img src="../image/list1 (3).png" alt="">
+                <div class="defintion">
+                    <h3>Programming  Mosh</h3>
+                    <p>Mosh Hamedani teaches programming through tutorials on topics like Python, JavaScript, C#. </p>
+                    <button>follow</button>
+                </div>
+            </section>
+            <section class="name_channels">
+                <img src="../image/list1 (2).png" alt="">
+                <div class="defintion">
+                    <h3>Academind</h3>
+                    <p>Although it's an Indian channel, it provides content in English. CodeWithHarry offers .</p>
+                    <button>follow</button>
+                </div>
+            </section>
+            <section class="name_channels">
+                <img src="../image/list1 (3).png" alt="">
+                <div class="defintion">
+                    <h3>CodeWithHarry</h3>
+                    <p>This is Harvard's free introductory computer science course, available on YouTube. </p>
+                    <button>follow</button>
+                </div>
+            </section>
+        </div>
+    </main>
+    </div>
+    <footer>
+        <div class="foot">
+
+               <h3><i class="fab fa-autoprefixer"></i><span>l</span>earn <span>f</span>ast</h3>
+            <div class="pow">
+                <ul>
+                   <li>learn</li>
+                   <li>keep</li>
+                   <li>safe</li>
+                   <li>write</li>
+                </ul>
+            </div>
+            <div class="dived">
+                <ul>
+                    <li>list</li>
+                    <li>service</li>
+                    <li>about us</li>
+                    <li>concat</li>
+                </ul>
+            </div>
+            <div class="artical">
+                <ul>
+                    <li>backends</li>
+                    <li>forntend</li>
+                    <li>framware</li>
+                    <li>library</li>
+                    <li>tools</li>
+                </ul>
+            </div>
+
+             <div class="icons">
+                <p><i class="fab fa-facebook"></i> face book.com /zuck </p>
+                <p> <i class="fab fa-instagram"></i> instgram .com /@goodies </p>
+                <p><i class="fab fa-whatsapp"></i> +969 771868945 </p>
+                <p><i class="fab fa-twitter"></i> x.com/elonmuusk </p>
+            </div>
+
+        </div>
+        <div class="least">
+            <p class="copy"><i class="fas fa-copyright"></i> all rights reserved for omar</p>
+        </div>
+
+    </footer>
+</body>
+
+</html>

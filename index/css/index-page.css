@@ -1,0 +1,742 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: system-ui;
+    font-weight: 500;
+  text-transform: capitalize;
+  
+  
+}
+:root {
+  --primary-color: rgb(240, 159, 59);
+
+}
+
+ .space_mag{
+
+    margin-top: 20px ;
+    margin-right: 150px;
+    margin-left: 150px;
+
+ }
+body{
+    
+     background-image:linear-gradient(50deg,#F5F5F5 ,#F5F5F5);
+}
+img{
+   max-width: 100%;
+   height: auto;
+}
+/* start the haeding for the web*/
+header{
+    display: flex;
+    justify-content: space-between;
+    /* background-color: aqua; */
+    align-items: center;
+    border-bottom: 1px solid var(--primary-color);
+    padding: 20px 0;
+    margin: 0 150px;
+}
+header i{
+    margin-right: 10px;
+    color:  rgb(252, 161, 50);
+}
+header h2{
+  font-size: 24px;
+  font-weight: 500;
+  text-transform: capitalize;
+  
+}
+main h2 span,
+ header h2 span{
+    color: rgb(216, 128, 19);
+ }
+header nav{
+
+}
+header nav ul {
+ list-style: none;
+ display: flex;
+}
+header nav ul li{
+ margin: 0 30px;
+}
+ header nav ul li a{
+ text-decoration: none;
+ font-size: 16px;
+ color: rgba(0, 0, 0, 0.793);
+ padding: 10px 0;
+
+ 
+ }
+ header nav ul li a:hover{
+    color: rgb(216, 128, 19);
+    border-bottom: 1px solid rgb(216, 128, 19);
+ }
+
+ header button{
+    border: none;
+    font-size: 16px;
+    background-color: var(--primary-color);
+    outline: none;
+      padding: 10px 20px;
+    border-radius: 10px;
+    transition: 1s;
+    color: white;
+ }
+ 
+
+ header button:hover{
+    background-color: rgb(216, 128, 19);
+    color: beige;
+ }
+
+ /*finsth the header*/
+ /*start the contain */
+ .contain{
+    display: flex;
+    width: 90%;
+    justify-content: space-between;
+    margin: 0 auto;
+    margin-top: 5%;
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    filter: drop-shadow(2px 2px 2px gray);
+ }
+ .contain .left{
+    width: 45%;
+    height: 240px;
+
+ }
+ .contain .right{
+    width: 45%;
+
+ }
+ .contain img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+ }
+ .right p span{
+    color: var(--primary-color);
+    font-size: 14px;
+ }
+ .right h1{
+    font-size: 36px;
+    font-weight: 700;
+    margin-top: 5px;
+ }
+ .right h1 span{
+    color:  var(--primary-color);
+    font-weight: 700;
+ }
+ .right #right{
+    font-size: 14px;
+    margin-top: 4%;
+
+ }
+ .right button{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: var(--primary-color);
+    color: aliceblue;
+    margin-top: 4%;
+    transition: 1s;
+ }
+ .right .read{
+    padding: 10px;
+    border-radius: 5px;
+    border:  1px solid rgb(216, 208, 208);
+    background-color: transparent;
+    color: black;
+    margin-left: 10px;
+    transition: 1s;
+ }
+ .right button:hover,
+  .right .read:hover{
+    background-color: var(--primary-color);
+    color: aliceblue;
+    transform: scale3d(1.2,1.2,1.2);
+  }
+  .divied{
+
+   margin: 6% auto 0 auto;
+   width:100%;
+   display: flex;
+   flex-direction: column;
+   gap: 30px;
+   justify-content: center;
+   align-items: center;
+                 
+  }
+  .divied h2{
+    
+    font-weight: 700;
+    margin-left: 2px;
+    text-align: center;
+    color:  var(--primary-color);
+  }
+  .divied .section{
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+   
+  }
+  .divied .section p{
+    padding: 10px 20px;
+    background-color: rgb(255, 255, 255);
+    font-size: 14px;
+    border-radius: 10px;
+    transition: 0.7s;
+  }
+  .divied .section #star{
+     padding: 10px 20px;
+    background-color: rgb(7, 8, 8);
+    font-size: 14px;
+    color:white ;
+    border-radius: 10px;
+
+  }
+  .divied .section p:hover{
+    background-color: black;
+    color: white;
+  }
+  /* finsh the latest*/
+  .boxes{
+    display: grid;
+     grid-template-columns: 30% 30% 30%;
+     width: 100%;
+     justify-content: space-around;
+   
+      margin-top:6%;
+      justify-content: center;
+      gap: 20px;
+  }
+ .box{
+    background-color: hwb(0 100% 0%);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    filter: drop-shadow(2px 2px 9px rgb(217, 215, 215));
+    gap: 10px;
+ }
+ .box .image{
+   width: 100%;
+   height: 200px;
+ }
+.box .image img{
+width: 100%;
+height: 100%;
+border-top-left-radius: 20px;
+border-top-right-radius: 20px;
+}
+.box .text{
+   padding: 20px;
+   height: 300px;
+   overflow: hidden;
+}
+.text p{
+   font-size: 14px;
+   color: rgb(92, 92, 92);
+}
+.text h3{
+   margin-top: 3%;
+   font-size: 24px;
+   color: var(--primary-color);
+}
+.text .art{
+   margin-top: 3%;
+}
+ .text hr{
+   
+   color: rgb(219, 213, 213);
+}
+.text .space{
+   
+}
+.box .final{
+   
+   padding-right: 40px;
+   padding-left: 40px;
+   display:  flex;
+   justify-content: space-between;
+   flex-direction: column;
+
+   
+}
+.final .cont{
+   display: flex;
+   justify-content: space-between;
+   margin: 5% 0;
+}
+.final .cont i{
+   margin-right: 10px;
+   color: var(--primary-color);
+}
+
+.final .cont span{
+   color: var(--primary-color);
+      transition: 0.7s;
+
+
+}
+
+.final .cont span i{
+   font-size: 12px;
+   
+}
+.final .cont p,
+.final .cont span p{
+   font-size: 14px;
+}
+.final .cont span i:hover{
+   font-size: 18px;
+}
+
+   /*fininsh the boxes*/
+.skills{
+   display: flex;
+   justify-content: space-between;
+   padding: 40px 40px;
+   background-image: linear-gradient(30deg,black,rgb(52, 36, 3),rgba(93, 59, 7, 0.941));
+   width: 90%;
+   margin-top: 8%;
+   margin-left: auto;
+   margin-right: auto;
+   border-radius: 20px;
+}
+.skills .level{
+   width: 45%;
+}
+.skills .form{
+   width: 45%;
+}
+.skills .level h3{
+   font-size: 28px;
+   color: white;
+
+}
+.skills .level p{
+   color: rgb(126, 123, 123);
+   margin-top: 2%;
+}
+.skills .form form{
+   display: flex;
+   justify-content: space-between;
+   margin-top: 8%;
+   
+}
+.skills .form input{
+   width:65%;
+}
+.skills .form button{
+   width: 30%;
+}
+.skills .form button,
+.skills .form input{
+   padding: 10px;
+   border-radius: 10px;
+   outline: none;
+}
+
+.skills .form input{
+   border: 1px solid gray;
+   background-color: transparent;
+}
+.skills .form button{
+   border: none;
+   background-color: var(--primary-color);
+   color: rgb(12, 12, 12);
+}
+/*finish skills */
+.show{
+   width: fit-content;
+   margin: 5% auto;
+   
+
+}
+.show p{
+   font-size: 16px;
+   color: rgb(248, 248, 248);
+   padding:20px 40px;
+   background-color:var(--primary-color);
+   border-radius: 25px;
+}
+.tranding{
+   margin-top: 5%;
+   width: 100%;
+   margin-bottom: 10%;
+   background-color:transparent;
+   padding: 40px;
+   border-radius: 0px;
+}
+.tranding h2{
+   font-size: 24px;
+   font-weight: 600;
+}
+.tranding h2 i{
+   margin-right: 15px;
+   color: var(--primary-color);
+}
+.tranding .trand{
+   width: 100%;
+   display:  flex;
+   justify-content: space-between;
+   flex-wrap: wrap;
+   gap: 30px;
+   margin-top: 5%;
+   
+
+}
+.trand .week{
+   width: 48%;
+   background-color: rgb(255, 255, 255);
+
+   display: flex;
+   justify-content: space-between;
+   border-radius: 40px;
+   filter: drop-shadow(2px 2px 2px rgb(229, 228, 228));
+
+}
+.week{
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+}
+.week .image{
+   width: 100%
+}
+.week .most_imp{
+   width: 100%;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-around;
+   padding: 20px;
+
+}
+.week .image .soft{
+   width: 100%;
+   height: 100%;
+}
+.soft img{
+   width: 100%;
+   height: 100%;
+   border-top-left-radius: 40px;
+   border-top-right-radius: 40px;
+
+}
+.week .most_imp span{
+   color: var(--primary-color);
+   padding: 5px 20px;
+   border-radius: 20px;
+   background-color: rgb(255, 232, 157);
+
+}
+.most_imp h3{
+   margin-top: 4%;
+   color: var(--primary-color);
+
+}
+.most_imp p{
+   margin-top: 3%;
+   color: rgb(92, 92, 92);
+}
+.image button{
+       border-radius:  20px;
+    border: none;
+    background-color: var(--primary-color);
+    padding: 15px 40px;
+    margin-top: 50%;
+    margin-left: 15%;
+    color: aliceblue;
+    transition: 0.6;
+
+}
+.image button:hover{
+   background-color: rgb(215, 138, 22);
+   transform: scale3d(1.2 ,1.2 ,1.2);
+   filter: drop-shadow(2px 2px 4px rgb(208, 102, 10));
+}
+
+
+ /* start footer*/
+footer{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(50deg,rgb(49, 49, 49),rgb(134, 127, 127));
+    justify-content: space-between;
+    padding: 40px 20px;
+    margin-top: 5%;
+    width: 100%;
+    flex-direction: column;
+    gap: 50px;
+}
+.foot{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+
+}
+.dived,
+.pow,
+.icons,
+.artical{
+color: var(--primary-color);
+}
+.icons li{
+    color: var(--primary-color);
+}
+ .foot h3{
+    color: aliceblue;
+ }
+h3 i,
+.foot h3 span{
+    color: var(--primary-color);
+}
+
+.least p{
+  color: aliceblue;
+}
+ul{
+    list-style: circle;
+}
+
+
+ @media (max-width:1250px)
+ {
+
+   .divied .section{
+      gap:10px;
+      justify-content: center;
+      flex-wrap: wrap;
+
+   }
+      
+   .dived .section p{
+      font-size: 12px;
+      padding: 5px 10px;
+   }
+
+   
+    header{
+      margin: 0 100px;
+    }
+       .space_mag{
+      margin: 0 100px;
+   }
+   
+
+  .boxes{
+      grid-template-columns: 49% 49%;
+      text-align: center;
+   }
+   .contain .right h1 span,
+   .contain .right h1{
+      font-size: 30px;
+   }
+   .contain .right{
+      width: 50%;
+   }
+}
+
+@media(max-width:900px){
+ 
+
+   .tranding{
+      padding:  0 150px;
+   }
+
+   .space_mag{
+      margin: 10px;
+   }
+   header h2{
+      font-size: 16px;
+      width: 100%;
+   }
+   header a button{
+      font-size: 10px;
+   }
+
+   
+
+   .foot{
+      flex-direction: column;
+      gap: 30px;
+   }
+   .skills{
+      width: 100%;
+      flex-direction: column;
+      padding: 10px;
+      align-items: center;
+   }
+  .skills .level
+  {
+   text-align: center;
+      width: 100%;
+   }
+   .skills .form{
+      width: 100%;
+   }
+   .space_mag{
+      margin: 20px 20px;
+   }
+   header nav ul li {
+    margin:10px;
+   }
+   header nav ul li a{
+      font-size: 14px;
+   }
+    header {
+      gap: 10px;
+       justify-content: space-between;
+    }
+    header h2{
+      width: 25%;
+    }
+   header button{
+      padding: 5px 20px;
+   }
+   .boxes{
+      grid-template-columns: 49% 49%;
+   }
+   .contain .left{
+      
+      width: 100%;
+   }
+   .contain .right{
+      width: 100%;
+   }
+      .contain .right h1 span,
+   .contain .right h1{
+      font-size: 26px;
+   }
+
+   .contain{
+      display: flex;
+      flex-direction: column;
+      width: 70%;
+   }
+
+     .divied .section{
+      gap:10px;
+     width: 100%;
+     flex-wrap: wrap;
+     
+   }
+   .divied .section p {
+      width: fit-content;
+   }
+   .trand .week{
+      width: 100%;
+   }
+   .trand {
+      width: 100%;
+   }
+
+}
+
+@media(max-width:726px)
+{
+
+
+
+    .tranding{
+      padding:  0;
+    }
+    header {
+
+      width: 100%;
+      margin: 0px;
+      padding: 20px;
+      border: none;
+      
+
+      
+   }
+
+   .contain{
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+   }
+
+        .boxes{
+      grid-template-columns:90% ;
+      text-align: center;
+   }
+       .divied .section{
+      gap:5px;
+   }
+      
+   .divied .section p{
+      font-size: 14px;
+      padding: 5px 10px;
+   }
+     
+   .contain .right{
+      text-align: center;
+   }
+      .contain .right h1 span,
+   .contain .right h1{
+      font-size: 24px;
+   }
+
+}
+
+@media(max-width:550px){
+   
+
+    header nav ul li {
+    margin:4px;
+   }
+   header nav ul li a{
+      font-size: 12px;
+   }
+    .artical,
+    .pow,
+    .dived,
+    .icons{
+        display: none;
+    }
+    header button{
+      padding: 5px;
+    }
+    header h2{
+      font-size: 14px;
+    }
+}
+@media(max-width:400px)
+{
+
+   header nav ul li a{
+      display: none;
+   };
+
+   
+
+    header {
+      justify-content: unset;
+    }
+   
+    .tranding{
+      padding:  0 10px;
+   }
+
+    .trand .week{
+      width: 100%;
+    }
+     main h1{
+      font-size: 30px;
+   }
+   main p{
+      font-size: 14px;
+   }
+}

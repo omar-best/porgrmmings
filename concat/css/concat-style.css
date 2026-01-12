@@ -1,0 +1,393 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: system-ui;
+    font-weight: 500;
+  text-transform: capitalize;
+  
+  
+}
+ :root {
+  --primary-color: rgb(240, 159, 59);
+
+ }
+
+ .space_mag{
+    margin: 20px 150px;
+ }
+body{
+
+ background-image:linear-gradient(50deg,#F5F5F5 ,#F5F5F5);}
+/* start the haeding for the web*/
+header{
+    margin: 0 150px;
+    display: flex;
+    justify-content: space-between;
+    /* background-color: aqua; */
+    align-items: center;
+    border-bottom: 1px solid var(--primary-color);
+    padding: 20px 0;
+}
+header i{
+    margin-right: 10px;
+    color:  rgb(252, 161, 50);
+}
+header h2{
+  font-size: 24px;
+  font-weight: 500;
+  text-transform: capitalize;
+  
+}
+main h2 span,
+ header h2 span{
+    color: rgb(216, 128, 19);
+ }
+header nav{
+
+}
+header nav ul {
+ list-style: none;
+ display: flex;
+}
+header nav ul li{
+ margin: 0 30px;
+}
+ header nav ul li a{
+ text-decoration: none;
+ font-size: 16px;
+ color: rgba(0, 0, 0, 0.793);
+ padding: 10px 0;
+
+ 
+ }
+ header nav ul li a:hover{
+    color: rgb(216, 128, 19);
+    border-bottom: 1px solid rgb(216, 128, 19);
+ }
+ 
+ header button{
+    padding: 10px 20px;
+    border-radius: 10px;
+     background-color: var(--primary-color);
+    border:none;
+    font-size: 16px;
+    outline: none;
+ }
+ header button:hover{
+    background-color: rgb(240, 159, 59);
+    transform:scale3d(1.1,1.1,1.2);
+    color: beige;
+ }
+ /*finsth the header*/
+ /*start disgin the main*/
+
+h1{
+    margin-top: 5%;
+    font-size: 30px;
+}
+h1 span{
+    color:  rgb(192, 109, 7);;
+}
+p{
+    margin-top: 1%;
+    font-size: 14px;
+    color: rgb(40, 22, 12);
+}
+i{
+    margin-right: 10px;
+    color:  rgb(252, 161, 50);
+}
+.contain{
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+      margin-top: 4%
+}
+.contain main{
+    width: 60%;
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+}
+.contain aside{
+    width: 35%;
+}
+main form .text{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+main form .text .t_note{
+    width: 100%;
+}
+main form .tobic input,
+main form .text .t_note input{
+padding: 10px;
+width:95%;
+border-radius: 10px;
+outline: none;
+border: 1px solid rgb(248, 232, 214);
+}
+main form .tobic input{
+ width: 98%;
+}
+main form .tobic {
+ 
+ margin-top: 20px;
+ 
+}
+main form textarea{
+    width: 98%;
+    height: 200px;
+    border-radius: 20px;
+    border: 1px solid rgb(248, 232, 214);
+    outline: none;
+    padding: 20px;
+
+}
+main form label{
+    margin-left: 5px;
+    margin-top: 10px;
+    display: inline-block;
+    color: rgb(58, 31, 17);
+}
+main form button{
+    margin-left: 25%;
+    margin-top: 20px;
+    width: 50%;
+    padding: 10px;
+    border-radius: 20px;
+    outline: none;
+    background-color: rgb(252, 161, 50); 
+    color: aliceblue;
+    border: none;
+    display: inline-block;
+}
+main form button:hover{
+    font-size: 16px;
+    background-color: rgb(255, 172, 39);
+}
+aside .location,
+aside .email,
+aside .number{
+    width: 100%;
+    display: flex;
+    margin-top: 10px;
+}
+aside .location i,
+aside .email i,
+aside .number i{
+    width: 50px;
+    padding: 20px 20px;
+    font-size: 20px;
+    background-color: beige;
+    padding-left: 17px;
+    display: inline-block;
+}
+aside section{
+    margin: 10px 10px;
+}
+aside h2{
+    text-align: center;
+
+}
+aside .information{
+    padding: 20px;
+    background-color:white ;
+    border-radius: 20px;
+}
+aside .information .icons{
+ display: flex;
+ font-size: 20px;
+ justify-content: flex-end;
+ margin-top: 20px;
+}
+aside .image{
+    margin-top: 10px;
+    width: 100%;
+    height: 140px;
+    background-image: url("../image/concat2.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+}
+aside .image button{
+    position:relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color:  rgb(252, 161, 50);
+    border: none;
+    color: aliceblue;
+    transition: 1s;     
+
+
+}
+aside .image button:hover{
+    color:rgb(139, 139, 252) ;
+
+}
+aside .image button i{
+    color: aliceblue;
+}
+
+
+
+ /* start footer*/
+footer{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(50deg,rgb(49, 49, 49),rgb(134, 127, 127));
+    justify-content: space-between;
+    padding: 40px 20px;
+    width: 100%;
+    flex-direction: column;
+    gap: 50px;
+}
+.foot{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+
+}
+.dived,
+.pow,
+.icons,
+.artical{
+color: var(--primary-color);
+}
+.icons li{
+    color: var(--primary-color);
+}
+ .foot h3{
+    color: aliceblue;
+ }
+h3 i,
+.foot h3 span{
+    color: var(--primary-color);
+}
+
+.least p{
+  color: aliceblue;
+}
+ul{
+    list-style: circle;
+}
+
+
+@media (max-width:1200px)
+{
+
+    header{
+        margin: 0 50px;
+    }
+    .space_mag{
+        margin:20px 50px;
+    }
+    .space_mag p,
+    .space_mag h1{
+        text-align: center;
+    }
+
+}
+@media(max-width:950px)
+{   
+
+
+
+    
+     
+    .contain{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        width: 100%;
+
+    }
+    .contain main{
+
+        width: 100%;
+
+    }
+  .contain  aside{
+        flex-direction: row;
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        align-items:center;
+        
+    }
+    aside .information{
+        width: 60%;
+    }
+    aside .image{
+        width: 40%;
+    }
+    .space_mag{
+        margin: 20px 25px;
+    }
+    header{
+        margin: 0 20px;
+    }
+
+    header nav ul li{
+        margin:  0 10px;
+    }
+    header h2{
+        font-size: 20px;
+    }
+    header button{
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    header nav ul li a{
+        font-size: 14px;
+    }
+
+
+}
+@media(max-width:750px)
+{
+
+    
+    .artical,
+    .pow,
+    .dived,
+    .icons{
+        display: none;
+    }
+}
+
+@media(max-width:550px)
+{
+
+    .space_mag{
+        margin:  20px 5px;
+    }
+    header nav ul li a{
+        display: none;
+    }
+   .contain aside{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+    }
+    aside .information{ 
+        width: 100%;
+    }
+     aside .image{
+        width: 100%;
+     }
+}
